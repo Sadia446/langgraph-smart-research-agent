@@ -1,0 +1,15 @@
+# Core agent framework
+langgraph
+langchain
+
+# LLM provider (Groq)
+langchain-groq
+
+# Tools
+langchain-tavily
+langchain-community
+wikipedia
+
+# Notebook / local running
+ipython
+python-dotenv
